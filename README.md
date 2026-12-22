@@ -53,7 +53,7 @@ Before mobile, I spent ten years in full-stack and team-lead roles in Brazil, bu
 </tr>
 <tr>
 <td width="56" valign="top"><a href="https://wrecktangle.zolfer.com"><img src="assets/project-wrecktangle.svg" width="40" height="40" alt="Wrecktangle"></a></td>
-<td><b><a href="https://wrecktangle.zolfer.com">Wrecktangle</a></b> · Windows<br>A Rectangle-style window manager. Snap the focused window to a half, a corner or the center with one shortcut.</td>
+<td><b><a href="https://wrecktangle.zolfer.com">Wrecktangle</a></b> · Linux and Windows<br>A Rectangle-style window manager for Linux and Windows. Snap the focused window to a half, a corner or the center with one shortcut.</td>
 <td nowrap valign="top">Inspired by<br><a href="https://rectangleapp.com">Rectangle</a></td>
 <td nowrap valign="top">Open source<br><a href="https://github.com/zolferfigueiredo/wrecktangle">GitHub</a></td>
 </tr>
