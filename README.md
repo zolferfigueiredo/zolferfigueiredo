@@ -31,7 +31,7 @@ Before mobile, I spent ten years in full-stack and team-lead roles in Brazil, bu
 </tr>
 <tr>
 <td width="56" valign="top"><a href="https://moniturn.zolfer.com"><img src="assets/project-moniturn.png" width="40" height="40" alt="Moniturn"></a></td>
-<td colspan="2"><b><a href="https://moniturn.zolfer.com">Moniturn</a></b> · macOS<br>Turn your Mac's screens off and on, or mirror them, from the menu bar. No cable to pull: press ⌃⌥⌘P and pick.</td>
+<td colspan="2"><b><a href="https://moniturn.zolfer.com">Moniturn</a></b> · macOS<br>Turn your Mac's screens off and on, or mirror them, from the menu bar. No cable to pull.</td>
 <td nowrap valign="top">Open source<br><a href="https://github.com/zolferfigueiredo/moniturn">GitHub</a></td>
 </tr>
 <tr>
